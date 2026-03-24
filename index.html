@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <h3>HOME</h3>
+                <div class="score-card">
+                    <p id="home-score">0</p>
+                </div>
+                <div class="add-btns">
+                    <div class="add-score-buttons">
+                        <button id="home-plus-1" onclick="homeAddOne()" class="number-el">+ 1 </button> 
+                    </div>
+                    <div class="add-score-buttons">
+                        <button id="home-plus-2" onclick="homeAddTwo()" class="number-el">+ 2 </button> 
+                    </div>
+                    <div class="add-score-buttons">
+                        <button id="home-plus-3" onclick="homeAddThree()" class="number-el">+ 3 </button> 
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h3>GUEST</h3>
+                 <div class="score-card">
+                    <p id="guest-score">0</p>
+                </div>
+                 <div class="add-btns">
+                    <div class="add-score-buttons">
+                        <button id="guest-plus-1" onclick="guestPlusOne()" class="number-el">+ 1 </button> 
+                    </div>
+                    <div class="add-score-buttons">
+                        <button id="guest-plus-1" onclick="guestPlusTwo()" class="number-el">+ 2 </button> 
+                    </div>
+                    <div class="add-score-buttons">
+                        <button id="guest-plus-1" onclick="guestPlusThree()" class="number-el">+ 3 </button> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="new-game-btn">
+                <button onclick="newGame()">New Game</button>
+            </div>
+        <script src="index.js"></script>
+    </body>
+</html>

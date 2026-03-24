@@ -1,0 +1,86 @@
+body {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        align-items: center;
+        justify-content: center;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    background-color: #1B244A;
+    width: 575px;
+    height: 385px;
+    align-items: center;
+    border-radius: 10px;
+}
+
+h3 {
+    font-family: 'Verdana', sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 35.9px;
+    color: #EEEEEE;
+    text-align: center;
+}
+
+.score-card {
+    background-color: #080001;
+    width: 155px;
+    height: 120px;
+    border-radius: 10px;
+}
+
+#home-score, #guest-score {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 90px;
+    color: #F94F6D;
+    text-align: center;
+    margin: 0px;
+    line-height: 126.7px;
+}
+
+.add-btns {
+    display: flex;
+    justify-content: space-around;
+}
+
+.add-score-buttons {
+    font-family: 'Verdana', sans-serif;
+    font-size: 16px;
+    border: 2px solid #9AABD8;
+    width: 45px;
+    height: 45px;
+    text-align: center;
+    color: #9AABD8;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+button {
+    height: 45px;
+    border-radius: 10px;
+    background-color: #1B244A;
+    border: none;
+    color: #9AABD8;
+
+}
+.number-el {
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    line-height: 45px;
+}
+
+.new-game-btn {
+    width: 575px;
+    background-color: #1B244A;
+    justify-content: center;
+    align-items: center;
+    margin-top: -10px;
+    border-radius: 10px;
+    display: flex;
+    border: 2px solid #9AABD8;
+}
